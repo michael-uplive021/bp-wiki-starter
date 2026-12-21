@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.0
+
+- Replaced the template selector and paid-pack orientation with a Personal ADE workspace starter.
+- Added an explicit confirmation before creating local Markdown files.
+- Added a read-only existing-vault inventory and a migration guide; the plugin never moves or rewrites existing notes.
+- Added public-safe starter material for raw intake, project handoffs, knowledge review, Runtime Thin, I/O, lineage, and periodic governance.
+- Kept the plugin ID bp-wiki-starter so existing installations can receive the update.
+
 ## 1.1.6
 
 - Removed the word "Obsidian" from the plugin manifest description to satisfy the Community directory automated review rule.

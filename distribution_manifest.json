@@ -1,0 +1,38 @@
+{
+  "distribution_manifest": {
+    "distribution_mode": "public_os_shell",
+    "public_version": "2.0.0",
+    "compatible_private_version": "runtime_thin_2026-11-07",
+    "source_private_commit": "uncommitted_workspace_derivative",
+    "export_profile": "public_shell",
+    "generated_at": "2026-12-21",
+    "generated_by": "codex",
+    "redaction_policy_version": "BP-WIKI-DISTRIBUTION-POLICY",
+    "files_included": [
+      "main.js",
+      "manifest.json",
+      "versions.json",
+      "styles.css",
+      "README.md",
+      "PRIVACY.md",
+      "SUBMISSION.md",
+      "CHANGELOG.md",
+      "LICENSE",
+      "test.js",
+      ".github/workflows/release.yml",
+      "distribution_manifest.json",
+      ".gitignore"
+    ],
+    "files_excluded": [
+      "private vault notes",
+      "project workbench and meeting records",
+      "personalized migration instructions",
+      "credentials and connector configuration",
+      "paid or restricted source material"
+    ],
+    "synthetic_examples_only": true,
+    "contains_private_data": false,
+    "human_reviewed": false,
+    "release_status": "candidate_not_published"
+  }
+}

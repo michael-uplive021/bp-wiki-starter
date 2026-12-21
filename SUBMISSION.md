@@ -1,68 +1,16 @@
-# Obsidian Community Submission
+# Community directory update
 
-Use this file when submitting BP-Wiki Starter through the Obsidian Community developer dashboard.
+This repository is already listed as BP-Wiki Starter under plugin ID bp-wiki-starter. Version 2.0.0 updates the existing entry; it is not a new submission or a second plugin.
 
-## Repository
+1. Review the public source, generated starter content, distribution manifest, and release diff.
+2. Confirm manifest.json on the default branch says version 2.0.0 and keeps ID bp-wiki-starter.
+3. Publish a GitHub release tagged 2.0.0 with main.js, manifest.json, and styles.css as individual assets.
+4. Check the existing entry's review status and update its listing text and screenshots in the Obsidian Community directory.
 
-```text
-https://github.com/michael-uplive021/bp-wiki-starter
-```
+The GitHub tag workflow can create the release assets. Do not push the tag until the release contents receive human review.
 
-## Plugin Metadata
+Suggested directory summary:
 
-```json
-{
-  "id": "bp-wiki-starter",
-  "name": "BP-Wiki Starter",
-  "author": "Jie Huang",
-  "description": "Create a free entry kit for BP-Wiki Public OS Shell and AI-ready knowledge work.",
-  "repo": "michael-uplive021/bp-wiki-starter"
-}
-```
+> Create a local AI workbench with source-preserving intake, project handoffs, and human review boundaries.
 
-## Pricing Label
-
-Recommended label: `Free`
-
-Reason: version `1.1.6` does not include in-plugin purchase, external payment links, account login, license validation, paid content-pack delivery, telemetry, or background network requests.
-
-The plugin may describe the separately distributed Public OS Shell package, but it does not sell, unlock, validate, or download paid material inside Obsidian.
-
-## Required Release
-
-Create a GitHub release with:
-
-```text
-Tag: 1.1.6
-Release name: 1.1.6
-```
-
-Attach:
-
-- `main.js`
-- `manifest.json`
-- `styles.css`
-
-## Disclosure Text
-
-BP-Wiki Starter is free to use. It creates a local starter kit for Public OS Shell inside the user's Obsidian vault. It does not require payment, does not require an account, does not make background network requests, does not collect telemetry, does not validate licenses, and does not update itself.
-
-## Forum Announcement Draft
-
-Title:
-
-```text
-BP-Wiki Starter: free entry kit for Public OS Shell
-```
-
-Body:
-
-```text
-BP-Wiki Starter is the free Obsidian entry point for Public OS Shell, a public-safe cognitive operating system shell for AI-assisted knowledge work.
-
-The plugin introduces the Public OS Shell model: dual-engine knowledge work, context gates, staging before promotion, agent contracts, night governance, and system evolution.
-
-It also includes 12 bilingual starter templates for quick onboarding. The templates are the entry layer; Public OS Shell is the core product path.
-
-The plugin is local-first and free. It does not process payment, require accounts, collect telemetry, or download paid material automatically.
-```
+The plugin is free and open source. It does not process payments, require an account, upload vault data, or run a background agent.
