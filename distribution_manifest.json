@@ -32,7 +32,7 @@
     ],
     "synthetic_examples_only": true,
     "contains_private_data": false,
-    "human_reviewed": false,
-    "release_status": "candidate_not_published"
+    "human_reviewed": true,
+    "release_status": "approved_for_release"
   }
 }
