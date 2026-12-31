@@ -1,1 +1,61 @@
-/* This release uses Obsidian's native controls and does not add custom styles. */
+.bpade {
+  overflow-wrap: anywhere;
+}
+.bpade .bpade-bar,
+.bpade .bpade-row,
+.bpade .bpade-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--size-4-2);
+  flex-wrap: wrap;
+}
+.bpade .bpade-bar, .bpade .bpade-row {
+  justify-content: space-between;
+}
+.bpade .bpade-bar, .bpade .bpade-hint {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  line-height: 1.5;
+  margin-bottom: var(--size-4-3);
+}
+.bpade .bpade-actions { margin: var(--size-4-3) 0; }
+.bpade .bpade-wide, .bpade .bpade-field input,
+.bpade .bpade-field textarea, .bpade .bpade-preview {
+  width: 100%;
+  margin: var(--size-4-1) 0 var(--size-4-2);
+}
+.bpade button {
+  min-height: 36px;
+  height: auto;
+  padding-block: var(--size-4-2);
+  white-space: normal;
+}
+.bpade button.bpade-link {
+  color: var(--text-accent);
+  background: transparent;
+  box-shadow: none;
+  padding-inline: 0;
+  font-size: var(--font-ui-small);
+}
+.bpade .bpade-link:hover { text-decoration: underline; }
+.bpade .bpade-field, .bpade .bpade-label {
+  display: block;
+  font-size: var(--font-ui-medium);
+  margin-top: var(--size-4-2);
+}
+.bpade .bpade-field input { height: 38px; }
+.bpade textarea { min-height: 76px; resize: vertical; }
+.bpade textarea.bpade-preview { height: 28vh; }
+.bpade .bpade-source {
+  border-top: 1px solid var(--background-modifier-border);
+  padding-block: var(--size-4-3);
+}
+.bpade .bpade-source summary { cursor: pointer; color: var(--text-accent); }
+.bpade .bpade-source p { margin-bottom: 0; }
+.bpade .bpade-result { font-weight: var(--font-semibold); color: var(--text-accent); }
+.bpade blockquote {
+  margin: var(--size-4-3) 0;
+  padding: var(--size-4-3);
+  border-inline-start: 3px solid var(--interactive-accent);
+  background: var(--background-secondary);
+}

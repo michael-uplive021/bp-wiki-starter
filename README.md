@@ -19,10 +19,14 @@ You might test preorders before committing to inventory. Record the result along
 ### Start with one project
 
 1. Install and enable **BP-Wiki ADE** in Community plugins.
-2. Run **Create ADE workspace** from the command palette and confirm.
-3. Open `Personal ADE/README.md`. Copy the handoff template in `02_Projects` and link one source you already have.
+2. Click the notebook-and-pen icon in the ribbon, or search **BP-Wiki ADE** in the command palette and choose **Start a project or try the example**.
+3. **Try a decision** without writing any files, or choose **Start with my material**. Ask a question and select existing notes, paste text, or do both.
 
-**Inspect current vault** gives you a read-only overview. Setup adds 14 Markdown files in a new folder and leaves existing notes in place. Work locally or share selected notes with Codex, Claude, or another AI tool. The plugin itself runs locally without a model or an account.
+Check the destination, then create one project note. Add the outcome when you know it. Next time, choose that note as a source.
+
+**Preview for AI** gives you an editable brief with excerpts from your sources. Copy only what you want to share. No model, account, or upload is required.
+
+Already using Personal ADE? Projects go in `Personal ADE/02_Projects` if that folder exists. Otherwise they use your default new-note location. **Inspect current vault** is read-only. **Create ADE workspace** is optional and adds 14 template and guide files in a new folder.
 
 ---
 
@@ -49,10 +53,14 @@ You might test preorders before committing to inventory. Record the result along
 ### 从手头的项目开始
 
 1. 在「第三方插件」中搜索 **BP-Wiki ADE**，安装并启用。
-2. 打开命令面板，运行 **Create ADE workspace** 并确认。
-3. 打开 `Personal ADE/README.md`，复制 `02_Projects` 里的接力卡模板，先关联一份已有资料。
+2. 点击侧栏的笔记本和笔图标，或在命令面板搜索 **BP-Wiki ADE**，选择「开始项目或体验案例」。
+3. 想先试试？选择「体验案例」，决定要不要给一款新产品备货。也可以直接点「用我的资料开始」，写下问题，选择已有笔记或粘贴一段材料。
 
-想先看看库里有什么，可以运行 **Inspect current vault**。插件在新文件夹中创建 14 份 Markdown 文件，原有笔记留在原处。插件在本地运行，不需要账号。你可以自己决定把哪些笔记交给 Codex、Claude 或其他 AI 工具。
+确认保存位置，创建一张项目卡。等结果出来，记下哪些判断对了，哪些需要修正。下次再遇到类似的问题，直接选这张卡作参考。
+
+点「预览给 AI 的内容」，可以先删改摘录，再复制给你选择的 AI 工具。插件不连接模型，不上传资料，也不需要账号。
+
+已有 `Personal ADE/02_Projects` 目录时，项目卡放在那里；否则沿用你新建笔记的默认位置。「查看现有库」只读。14 份模板和指南可以按需安装。
 
 **让 AI 帮你完成今天的工作，也让今天的工作成就明天的你。**
 

@@ -1,9 +1,9 @@
 {
   "id": "bp-wiki-starter",
   "name": "BP-Wiki ADE",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "minAppVersion": "1.8.0",
-  "description": "Create a local AI workbench with source-preserving intake, project handoffs, and human review boundaries.",
+  "description": "Turn everyday work into lasting knowledge and better judgment. Start with your own notes and bring what you learn to the next project.",
   "author": "Jie Huang",
   "authorUrl": "https://github.com/michael-uplive021",
   "isDesktopOnly": false

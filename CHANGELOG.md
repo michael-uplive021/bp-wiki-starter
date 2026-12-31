@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.0
+
+- Open the bilingual start screen from the ribbon, settings or command palette.
+- Make a launch decision, explore three sources, and decide again without creating files.
+- Create one linked project note from selected notes, pasted material or both. Reuse earlier projects as sources.
+- Review and edit a local brief before copying it to an AI tool. No API key or network connection required.
+- Keep the optional workspace and read-only inventory commands. Existing workspaces are not migrated.
+
 ## 2.0.0
 
 - Replaced the template selector and paid-pack orientation with a Personal ADE workspace starter.
