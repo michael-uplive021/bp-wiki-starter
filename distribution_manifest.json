@@ -32,8 +32,9 @@
     ],
     "synthetic_examples_only": true,
     "contains_private_data": false,
-    "human_reviewed": false,
-    "release_status": "scope_approved_pending_release_review",
-    "source_public_commit": "07c32b1"
+    "human_reviewed": true,
+    "release_status": "approved_for_release",
+    "source_public_commit": "07c32b1",
+    "reviewed_public_commit": "88d5dc4cafb5021085207590175cc50600a65e01"
   }
 }
